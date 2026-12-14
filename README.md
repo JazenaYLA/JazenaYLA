@@ -37,7 +37,7 @@ A quick map of tools I previously deployed, forked, or benchmarked—and what re
 | **Vector, Hybrid Search & GraphRAG** | `Chroma` *(local prototyping only)*, `Weaviate` *(heavy homelab footprint)*, `NebulaGraph` *(cluster-scale overkill)* | **`PostgreSQL 17` (`pgvector` / `Supabase`)** unified store, **`Qdrant`** dedicated Rust vector engine, **`Meilisearch`** hybrid lexical/vector search, **`Neo4j`** for multi-hop CTI knowledge graphs |
 | **CTI, DFIR & Exposure Validation Fabric** | Isolated single-tool Docker Compose silos | Shared `cti-net` fabric integrating **Filigran XTM (`OpenCTI`, `OpenAEV`)**, **`MISP`** (`misp-stix`, `misp-galaxy`, `misp-modules`, `misp-airgap`), **`Wazuh`**, **`DFIR-IRIS`**, **`TheHive` & `Cortex`**, **`FlowIntel`**, **`Vulnerability-Lookup`**, **`DeTTECT`**, **`ransomware.live`** |
 | **Malware Sandboxing, Telemetry & Deception** | Legacy Python IoT/Telnet honeypots (`iot_honeypot`, `hontel`, `telnet-iot-honeypot`), `Cuckoo` / `Cuckoo3`, `Dionaea`, `MHN`, `ESET Sampleshare` | **`CAPEv2`** (`CAPESandbox/community`, `cape2stix`), **`Mandiant capa`**, **`T-Pot` (`tpotce`)** & **`Glutton`**, **`Arkime`** PCAP telemetry (successor to Moloch), and behavioral ML clustering (`Malheur` lineage → modern ensemble MLOps) |
-| **Dark Web OSINT & Homelab Infra** | Podman, CasaOS, LXC-hosted NAS | **Proxmox VE LXCs** (`ProxmoxVE` helper-scripts) + **Docker CE / Dockge**, **`AIL Framework` + `Lacus` + `Lookyloo`**, **Forgejo + `forgejo-mcp`**, **Caddy (`CaddyGen` / `caddymanager`)**, **Vaultwarden**, **Cloudflared** |
+| **Dark Web OSINT & Homelab Infra** | Podman, CasaOS, LXC-hosted NAS, SmartThings Groovy/dev *(paid model shift)* | **Proxmox VE LXCs** (`ProxmoxVE` helper-scripts) + **Docker CE / Dockge**, **`AIL Framework` + `Lacus` + `Lookyloo`**, **Forgejo + `forgejo-mcp`**, **Caddy (`CaddyGen` / `caddymanager`)**, **Vaultwarden**, **Home Assistant**, **Cloudflared** |
 
 ---
 
@@ -51,5 +51,5 @@ Explore my categorized tooling radar on the [**Stars tab**](https://github.com/J
 - [🕵️ Dark Web & OSINT](https://github.com/stars/JazenaYLA/lists/dark-web-osint) — AIL Framework, Lacus, Lookyloo, Firecrawl
 - [🤖 Agentic AI & SOAR](https://github.com/stars/JazenaYLA/lists/agentic-ai-soar) — n8n, Shuffle, Dify, Langflow, and flagship public reference stacks
 - [🧠 Local LLMs, RAG & Vectors](https://github.com/stars/JazenaYLA/lists/local-llms-rag-vectors) — Ollama, LocalAI, LibreChat, Open WebUI, AnythingLLM, SurfSense, Qdrant, Supabase, Neo4j
-- [🛠️ Homelab & Tinkering](https://github.com/stars/JazenaYLA/lists/homelab-tinkering) — Proxmox VE helper-scripts, Caddy, Vaultwarden, OpenWISP, smart-home & weekend creative/hardware tinkering
+- [🛠️ Homelab & Tinkering](https://github.com/stars/JazenaYLA/lists/homelab-tinkering) — Proxmox VE helper-scripts, Caddy, Vaultwarden, OpenWISP, Home Assistant & weekend creative/hardware tinkering
 - [🗄️ Legacy & Archived Radar](https://github.com/stars/JazenaYLA/lists/legacy-archived-radar) — Previously deployed or benchmarked tools now archived upstream or superseded
